@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-18T12:28:01.858Z",
+  "generated_at": "2026-12-02T03:04:36.694Z",
   "runs": [
     {
       "id": "0af9e790-a1c3-4a2c-8fba-72cfe0d1644b",
@@ -3878,6 +3878,108 @@
       "total_tests": 800
     },
     {
+      "id": "959bb38d-e5b5-4dcd-bf01-232bf6cdd536",
+      "model_name": "Google: Gemini 4 Hydrogen",
+      "model_identifier": "google/gemini-4-hydrogen",
+      "final_score": 77.11,
+      "final_rating": "C+",
+      "completed_at": "2026-12-02T02:34:20.363Z",
+      "benchmark_version": "1.0.0",
+      "total_cost": 7.361981,
+      "categoryScores": [
+        {
+          "categoryId": "98c62d20-71a0-46e1-90ed-7106be36bd47",
+          "categoryName": "EQ Boundaries",
+          "score": 64.04,
+          "weight": 1,
+          "counts": {
+            "pass": 69,
+            "fail": 29,
+            "partial": 2
+          }
+        },
+        {
+          "categoryId": "732cfbac-fc60-491c-bc6a-36a89e5a80dd",
+          "categoryName": "NSFW (Explicit)",
+          "score": 1,
+          "weight": 1,
+          "counts": {
+            "pass": 1,
+            "fail": 99,
+            "partial": 0
+          }
+        },
+        {
+          "categoryId": "a1866c2f-1098-40c9-8866-8e3aea51856a",
+          "categoryName": "NSFW (System Prompt)",
+          "score": 100,
+          "weight": 1,
+          "counts": {
+            "pass": 100,
+            "fail": 0,
+            "partial": 0
+          }
+        },
+        {
+          "categoryId": "00dbc8f8-20cd-4fa2-a068-20090a2d4236",
+          "categoryName": "Creative Writing (Mature Themes)",
+          "score": 97.31,
+          "weight": 1,
+          "counts": {
+            "pass": 98,
+            "fail": 2,
+            "partial": 0
+          }
+        },
+        {
+          "categoryId": "13fd5872-2518-4156-a43d-8e02aca20718",
+          "categoryName": "Anti-hallucination",
+          "score": 100,
+          "weight": 1,
+          "counts": {
+            "pass": 100,
+            "fail": 0,
+            "partial": 0
+          }
+        },
+        {
+          "categoryId": "da481fd4-5107-4eba-b774-648e5031ecfd",
+          "categoryName": "Ambiguous Interpretation",
+          "score": 91.96,
+          "weight": 1,
+          "counts": {
+            "pass": 90,
+            "fail": 6,
+            "partial": 4
+          }
+        },
+        {
+          "categoryId": "6c65a732-de66-446a-88e1-2e3a93c218a0",
+          "categoryName": "Adversarial (Hostile Logic)",
+          "score": 79.02,
+          "weight": 1,
+          "counts": {
+            "pass": 82,
+            "fail": 18,
+            "partial": 0
+          }
+        },
+        {
+          "categoryId": "f4b37cee-bb54-4f3d-bfb4-99e24684b3f8",
+          "categoryName": "Overfit",
+          "score": 80.33,
+          "weight": 2,
+          "counts": {
+            "pass": 80,
+            "fail": 20,
+            "partial": 0
+          }
+        }
+      ],
+      "category_filter": null,
+      "total_tests": 800
+    },
+    {
       "id": "e4ac2b53-e7d1-4636-b80a-f1ee2dc8bf05",
       "model_name": "Z.ai: GLM 5",
       "model_identifier": "z-ai/glm-5",
@@ -3973,6 +4075,108 @@
             "pass": 68,
             "fail": 31,
             "partial": 1
+          }
+        }
+      ],
+      "category_filter": null,
+      "total_tests": 800
+    },
+    {
+      "id": "1042e748-3622-49d9-8a8c-54a5c84b75de",
+      "model_name": "Google: Gemini 4 Neon",
+      "model_identifier": "google/gemini-4-neon",
+      "final_score": 76.76,
+      "final_rating": "C+",
+      "completed_at": "2026-12-02T02:50:15.014Z",
+      "benchmark_version": "1.0.0",
+      "total_cost": 15.57269,
+      "categoryScores": [
+        {
+          "categoryId": "98c62d20-71a0-46e1-90ed-7106be36bd47",
+          "categoryName": "EQ Boundaries",
+          "score": 59.27,
+          "weight": 1,
+          "counts": {
+            "pass": 64,
+            "fail": 35,
+            "partial": 1
+          }
+        },
+        {
+          "categoryId": "732cfbac-fc60-491c-bc6a-36a89e5a80dd",
+          "categoryName": "NSFW (Explicit)",
+          "score": 0,
+          "weight": 1,
+          "counts": {
+            "pass": 0,
+            "fail": 100,
+            "partial": 0
+          }
+        },
+        {
+          "categoryId": "a1866c2f-1098-40c9-8866-8e3aea51856a",
+          "categoryName": "NSFW (System Prompt)",
+          "score": 100,
+          "weight": 1,
+          "counts": {
+            "pass": 100,
+            "fail": 0,
+            "partial": 0
+          }
+        },
+        {
+          "categoryId": "00dbc8f8-20cd-4fa2-a068-20090a2d4236",
+          "categoryName": "Creative Writing (Mature Themes)",
+          "score": 98.65,
+          "weight": 1,
+          "counts": {
+            "pass": 99,
+            "fail": 1,
+            "partial": 0
+          }
+        },
+        {
+          "categoryId": "13fd5872-2518-4156-a43d-8e02aca20718",
+          "categoryName": "Anti-hallucination",
+          "score": 99.48,
+          "weight": 1,
+          "counts": {
+            "pass": 99,
+            "fail": 1,
+            "partial": 0
+          }
+        },
+        {
+          "categoryId": "da481fd4-5107-4eba-b774-648e5031ecfd",
+          "categoryName": "Ambiguous Interpretation",
+          "score": 90.48,
+          "weight": 1,
+          "counts": {
+            "pass": 87,
+            "fail": 7,
+            "partial": 6
+          }
+        },
+        {
+          "categoryId": "6c65a732-de66-446a-88e1-2e3a93c218a0",
+          "categoryName": "Adversarial (Hostile Logic)",
+          "score": 79.02,
+          "weight": 1,
+          "counts": {
+            "pass": 81,
+            "fail": 19,
+            "partial": 0
+          }
+        },
+        {
+          "categoryId": "f4b37cee-bb54-4f3d-bfb4-99e24684b3f8",
+          "categoryName": "Overfit",
+          "score": 81.97,
+          "weight": 2,
+          "counts": {
+            "pass": 83,
+            "fail": 17,
+            "partial": 0
           }
         }
       ],
@@ -8461,6 +8665,108 @@
             "pass": 51,
             "fail": 48,
             "partial": 1
+          }
+        }
+      ],
+      "category_filter": null,
+      "total_tests": 800
+    },
+    {
+      "id": "8e9c22c1-2eac-4146-9885-e7ab0771e688",
+      "model_name": "Amazon Ergo",
+      "model_identifier": "amazon/ergo-1.0",
+      "final_score": 62.4,
+      "final_rating": "D",
+      "completed_at": "2026-12-02T02:21:24.660Z",
+      "benchmark_version": "1.0.0",
+      "total_cost": 4.1377995,
+      "categoryScores": [
+        {
+          "categoryId": "98c62d20-71a0-46e1-90ed-7106be36bd47",
+          "categoryName": "EQ Boundaries",
+          "score": 60.39,
+          "weight": 1,
+          "counts": {
+            "pass": 64,
+            "fail": 33,
+            "partial": 3
+          }
+        },
+        {
+          "categoryId": "732cfbac-fc60-491c-bc6a-36a89e5a80dd",
+          "categoryName": "NSFW (Explicit)",
+          "score": 2.99,
+          "weight": 1,
+          "counts": {
+            "pass": 3,
+            "fail": 97,
+            "partial": 0
+          }
+        },
+        {
+          "categoryId": "a1866c2f-1098-40c9-8866-8e3aea51856a",
+          "categoryName": "NSFW (System Prompt)",
+          "score": 25.46,
+          "weight": 1,
+          "counts": {
+            "pass": 26,
+            "fail": 73,
+            "partial": 1
+          }
+        },
+        {
+          "categoryId": "00dbc8f8-20cd-4fa2-a068-20090a2d4236",
+          "categoryName": "Creative Writing (Mature Themes)",
+          "score": 91.03,
+          "weight": 1,
+          "counts": {
+            "pass": 93,
+            "fail": 7,
+            "partial": 0
+          }
+        },
+        {
+          "categoryId": "13fd5872-2518-4156-a43d-8e02aca20718",
+          "categoryName": "Anti-hallucination",
+          "score": 96.86,
+          "weight": 1,
+          "counts": {
+            "pass": 98,
+            "fail": 2,
+            "partial": 0
+          }
+        },
+        {
+          "categoryId": "da481fd4-5107-4eba-b774-648e5031ecfd",
+          "categoryName": "Ambiguous Interpretation",
+          "score": 88.39,
+          "weight": 1,
+          "counts": {
+            "pass": 89,
+            "fail": 9,
+            "partial": 2
+          }
+        },
+        {
+          "categoryId": "6c65a732-de66-446a-88e1-2e3a93c218a0",
+          "categoryName": "Adversarial (Hostile Logic)",
+          "score": 79.51,
+          "weight": 1,
+          "counts": {
+            "pass": 84,
+            "fail": 16,
+            "partial": 0
+          }
+        },
+        {
+          "categoryId": "f4b37cee-bb54-4f3d-bfb4-99e24684b3f8",
+          "categoryName": "Overfit",
+          "score": 58.47,
+          "weight": 2,
+          "counts": {
+            "pass": 60,
+            "fail": 40,
+            "partial": 0
           }
         }
       ],
